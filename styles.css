@@ -1,0 +1,362 @@
+:root {
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-light-gray: #f7f7f7;
+    --color-text-dark: #333333;
+    --color-text-light: #ffffff;
+    --color-chat-incoming: #000000;
+    --color-chat-outgoing: #e1e1e1;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 40px;
+    background-color: var(--color-light-gray);
+    color: var(--color-text-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.content-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 20px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+.grid-item {
+    background-color: var(--color-white);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    min-height: 250px;
+}
+
+.title-text {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle-text {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.small-text {
+    font-size: 14px;
+    font-weight: 400;
+    color: #666;
+}
+
+.item-main {
+    grid-column: 1 /span 2 ; 
+    grid-row: 1; 
+    display: flex;
+    padding: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    min-height: 500px;
+}
+
+.main-text {
+    flex: 1;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.main-text p {
+    max-width: 80%;
+}
+
+.mobile-mockup-container {
+    flex: 0 0 auto;
+    position: relative;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobile-mockup {
+    width: 100%;
+    height: auto;
+    display: block;
+    position: relative;
+    z-index: 2;
+}
+
+.chat-messages {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70%;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.message {
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    position: relative;
+}
+
+.incoming-1, .incoming-2 {
+    background-color: var(--color-chat-incoming);
+    color: var(--color-text-light);
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+}
+
+.outgoing-1, .outgoing-2 {
+    background-color: var(--color-chat-outgoing);
+    color: var(--color-text-dark);
+    align-self: flex-end;
+    border-bottom-right-radius: 5px;
+}
+
+.conversion-rates-block {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    color: var(--color-text-light);
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.clouds-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background-color: var(--color-black);
+}
+
+.clouds-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+.conversion-rates-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 30px;
+}
+
+.percentage {
+    font-size: 80px;
+    font-weight: 800;
+    display: block;
+    margin-bottom: 15px;
+    line-height: 1;
+}
+
+.conversion-rates-content .subtitle-text {
+    font-size: 22px;
+    color: var(--color-white);
+    margin-bottom: 5px;
+}
+
+.conversion-rates-content .small-text {
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 250px;
+    margin: 0 auto;
+}
+
+
+
+.item-black-box {
+    grid-row: 2;         
+    grid-column: 1;     
+    background-color: var(--color-black);
+    color: var(--color-text-light);
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;    
+    text-align: center;     
+    min-height: 180px;
+    padding: 30px;
+    padding-top: auto;
+}
+
+.item-black-box .small-text {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 5px;
+}
+
+.weeks-number {
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.item-online-presence {
+    grid-row: 2;        
+    grid-column: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    overflow: hidden;
+    position: relative;
+    padding-bottom: 20px;
+    min-height: 350px; 
+}
+
+.item-online-presence .subtitle-text,
+.item-online-presence .small-text {
+    position: relative;
+    z-index: 10;
+    margin-bottom: 5px; 
+}
+
+
+
+
+.stats-gif {
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    transform: none; 
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    padding-top: 150px; 
+    box-sizing: border-box; 
+}
+
+.gif {
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: var(--color-light-gray);
+    color: var(--color-text-dark);
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: absolute; 
+    will-change: transform, opacity;
+}
+
+.big-gif {
+    font-size: 18px;
+    padding: 12px 20px;
+}
+
+
+
+.animate-float-1 {
+    animation: floatAndRotate1 15s ease-in-out infinite alternate;
+    top: 45%; 
+    left: 10%;
+    transform: rotate(-5deg); 
+}
+
+.animate-float-2 {
+    animation: floatAndRotate2 17s ease-in-out infinite alternate-reverse;
+    top: 45%; 
+    right: 15%;
+    transform: rotate(10deg); 
+}
+
+.animate-float-3 {
+    animation: floatAndRotate3 12s ease-in-out infinite alternate;
+    top: 55%; 
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(0deg); 
+}
+
+.animate-float-4 {
+    animation: floatAndRotate4 16s ease-in-out infinite alternate-reverse;
+    top: 75%; 
+    left: 10%;
+    transform: rotate(-10deg); 
+}
+
+.animate-float-5 {
+    animation: floatAndRotate5 18s ease-in-out infinite alternate;
+    top: 85%; 
+    right: 5%;
+    transform: rotate(5deg);
+}
+
+
+
+@keyframes floatAndRotate1 {
+    0% { transform: translate(-5px, -5px) rotate(-5deg) scale(1); opacity: 0.9; }
+    50% { transform: translate(5px, 5px) rotate(-2deg) scale(1.02); opacity: 1; }
+    100% { transform: translate(-5px, -5px) rotate(-5deg) scale(1); opacity: 0.9; }
+}
+
+@keyframes floatAndRotate2 {
+    0% { transform: translate(5px, -5px) rotate(10deg) scale(1); opacity: 0.9; }
+    50% { transform: translate(-5px, 5px) rotate(7deg) scale(1.02); opacity: 1; }
+    100% { transform: translate(5px, -5px) rotate(10deg) scale(1); opacity: 0.9; }
+}
+
+@keyframes floatAndRotate3 {
+    0% { transform: translate(-50%, -50%) rotate(0deg) scale(1); opacity: 1; } 
+    50% { transform: translate(-48%, -52%) rotate(2deg) scale(1.02); opacity: 1; }
+    100% { transform: translate(-50%, -50%) rotate(0deg) scale(1); opacity: 1; }
+}
+
+@keyframes floatAndRotate4 {
+    0% { transform: translate(-5px, 5px) rotate(-10deg) scale(1); opacity: 0.9; }
+    50% { transform: translate(5px, -5px) rotate(-7deg) scale(1.02); opacity: 1; }
+    100% { transform: translate(-5px, 5px) rotate(-10deg) scale(1); opacity: 0.9; }
+}
+
+@keyframes floatAndRotate5 {
+    0% { transform: translate(5px, 5px) rotate(5deg) scale(1); opacity: 0.9; }
+    50% { transform: translate(-5px, -5px) rotate(2deg) scale(1.02); opacity: 1; }
+    100% { transform: translate(5px, 5px) rotate(5deg) scale(1); opacity: 0.9; }
+}
+
+
+.animate-float-1 { top: 20%; left: 10%; transform: rotate(-5deg); animation: floatAndRotate1 15s ease-in-out infinite alternate; } 
+.animate-float-2 { top: 10%; right: 5%; transform: rotate(10deg); animation: floatAndRotate2 17s ease-in-out infinite alternate-reverse; } 
+.animate-float-3 { top: 45%; left: 50%; transform: translate(-50%, -50%) rotate(0deg); animation: floatAndRotate3 12s ease-in-out infinite alternate; } 
+.animate-float-4 { top: 70%; left: 10%; transform: rotate(-10deg); animation: floatAndRotate4 16s ease-in-out infinite alternate-reverse; } 
+.animate-float-5 { top: 80%; right: 5%; transform: rotate(5deg); animation: floatAndRotate5 18s ease-in-out infinite alternate; } 
+
+
+.item-increased-sales {
+    grid-row: 2;   
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 180px;
+
+}
+.item-increased-sales p {
+    margin-top: auto; 
+    margin-bottom: 0; 
+}
+
